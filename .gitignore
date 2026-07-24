@@ -1,0 +1,8 @@
+data/
+models/
+*.pkl
+*.h5
+*.pt
+__pycache__/
+.env
+venv/
